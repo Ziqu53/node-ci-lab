@@ -1,0 +1,14 @@
+{
+  "name": "node-ci-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сводка по заявкам для лабораторной работы с GitHub Actions",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test index.test.js",
+    "lint": "eslint index.js index.test.js --max-warnings=0"
+  },
+  "devDependencies": {
+    "eslint": "9.39.1"
+  }
+}
